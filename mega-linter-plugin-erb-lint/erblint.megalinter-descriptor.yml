@@ -1,0 +1,19 @@
+descriptor_id: RUBY
+descriptor_type: tooling_format
+descriptor_flavors:
+  - ruby
+file_extensions:
+  - ".erb"
+linters:
+  # ERBLINT
+  - linter_name: erblint
+    linter_repo: https://github.com/Shopify/erb-lint
+    cli_executable: erb_lint
+    config_file_name: .erb-lint.yml
+    cli_config_arg_name: "--config"
+    cli_lint_fix_arg_name: "--autocorrect"
+    cli_help_arg_name: "--help"
+    cli_version_arg_name: "--version"
+    examples:
+      - "erb_lint erb_file.html.erb"
+      - "erb_lint --autocorrect erb_file.html.erb"
